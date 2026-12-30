@@ -1,14 +1,14 @@
 <h1 align="center">Paras Shenmare · Neumorphic Portfolio</h1>
 
 <p align="center">
-  <a href="https://shenmareparasold.vercel.app/">Live portfolio</a> ·
-  <a href="https://shenmareparasold.vercel.app/#projects">Projects</a> ·
+  <a href="https://old.shenmareparas.tech/">Live portfolio</a> ·
+  <a href="https://old.shenmareparas.tech/#projects">Projects</a> ·
   <a href="ParasResume.pdf">Résumé PDF</a>
 </p>
 
 A single-page portfolio showcasing my projects, skills and experience. Soft shadows give the cards and controls a raised appearance. The site follows your device’s color scheme and lets you switch between light and dark themes.
 
-[![Portfolio home page introducing Paras Shenmare](https://github.com/shenmareparas/Portfolio_Website_Neumorphism/assets/112749923/9504448d-498f-4c37-96aa-9b61cc78237f)](https://shenmareparasold.vercel.app/)
+[![Portfolio home page introducing Paras Shenmare](https://github.com/shenmareparas/Portfolio_Website_Neumorphism/assets/112749923/9504448d-498f-4c37-96aa-9b61cc78237f)](https://old.shenmareparas.tech/)
 
 ## Explore the site
 
