@@ -6,3 +6,38 @@
 @media(max-width:767px){#home{overflow-x:clip}}
 @media(max-width:767px){.header-right{position:relative;right:12px}}
 .resume-single-list .description a{color:var(--color-primary);text-decoration:underline}.resume-single-list:hover .description a{color:inherit}.rn-portfolio .category-info .category-list{display:flex;flex-wrap:wrap;gap:6px}
+
+#theme-picker {
+  display: inline-flex;
+  padding: 3px;
+  border-radius: 24px;
+  background: var(--background-color-1, #212428);
+  box-shadow: var(--shadow-1);
+}
+#theme-picker button {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  background: transparent;
+  color: #c4cfde;
+  border: none;
+  border-radius: 50%;
+  font-size: 17px;
+  cursor: pointer;
+}
+#theme-picker button[aria-pressed=true] {background:#34383e;color:#ff805f}
+.white-version #theme-picker,
+.white-version button[aria-controls="moreProjects"] {
+  background: var(--gradient-box-w);
+  box-shadow: var(--shadow-white-3);
+  color: #252a32;
+}
+.white-version #theme-picker button {color:#454b54}
+.white-version #theme-picker button[aria-pressed=true] {color:#bd3519;background:white;box-shadow:0 2px 6px #34455b24}
+#theme-picker button:hover {color:var(--color-primary)}
+button[aria-controls="moreProjects"] {width:auto;max-width:100%}
+.white-version button[aria-controls="moreProjects"]::before {background:linear-gradient(145deg,#fff,#e2e8ec)}
+.white-version button[aria-controls="moreProjects"]:hover {color:#b53218}
+#theme-picker button:focus-visible,button[aria-controls="moreProjects"]:focus-visible {outline:2px solid var(--color-primary);outline-offset:3px}
