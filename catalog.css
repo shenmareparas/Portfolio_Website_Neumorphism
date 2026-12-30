@@ -19,3 +19,4 @@
  #home .cd-words-wrapper b{font-size:clamp(18px,5.7vw,29px)}
 }
 @media(max-width:767px){#home{overflow-x:clip}}
+@media(max-width:767px){.header-right{position:relative;right:12px}}
