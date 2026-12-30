@@ -19,8 +19,8 @@ The site starts with your device’s color preference. Use the theme switcher to
 The compiled styles and scripts are included. With Python 3 installed, run the following commands.
 
 ```sh
-git clone https://github.com/shenmareparas/Portfolio_Website_Neumorphism.git
-cd Portfolio_Website_Neumorphism
+git clone https://github.com/shenmareparas/Portfolio_Neumorphism.git
+cd Portfolio_Neumorphism
 python3 -m http.server 8000 --bind 127.0.0.1
 ```
 
@@ -38,4 +38,4 @@ Open [localhost:8000](http://127.0.0.1:8000/). Try switching themes and hovering
 
 **Before testing the contact form**, replace both the form action and the `scriptURL` value in `index.html` with your own Google Apps Script endpoint. Before publishing a fork, update the résumé PDF and its external link, then replace or remove the analytics and advertising identifiers.
 
-[Email me](mailto:shenmareparas@gmail.com) · [Report an issue](https://github.com/shenmareparas/Portfolio_Website_Neumorphism/issues)
+[Email me](mailto:shenmareparas@gmail.com) · [Report an issue](https://github.com/shenmareparas/Portfolio_Neumorphism/issues)
